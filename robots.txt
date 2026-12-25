@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://kimgangminkimgangmin-a11y.github.io/sitemap.xml
